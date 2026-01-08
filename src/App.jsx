@@ -21,9 +21,9 @@ function App() {
           <p className='title-3'>Timeless Jewellery Crafted to Shine Forever</p>
           <motion.button whileHover={{scale:1.2}} animate={{rotate:360}} transition={{duration:2, delay:2}}  className='btn-explore'>Explore Now</motion.button>
        
-          <video autoPlay loop muted className='video'>
-            `<source src="public/jewellery.mp4" type="video/mp4" /> 
-          </video>`
+          <video autoPlay loop muted className="video">
+            <source src="/jewellery.mp4" type="video/mp4"/> 
+          </video>
         </div>
       </div>
       <div className='ourbrands'>
@@ -31,19 +31,19 @@ function App() {
               <h2 className='collec-title'>Collections</h2>
               <div className='cards'>
                 <motion.div whileHover={{scale:1.2}} className='card'>
-                  <img src="public/jewell1.jpg" alt="Necklace" className='card-image' />
+                  <img src="/jewell1.jpg" alt="Necklace" className='card-image' />
                   <h3 className='card-title'>Necklaces</h3>
                   </motion.div>
                 <motion.div whileHover={{scale:1.2}} className='card'>
-                  <img src="public/jewel2.jpg" alt="Necklace" className='card-image' />
+                  <img src="/jewel2.jpg" alt="Necklace" className='card-image' />
                   <h3 className='card-title'>Necklaces</h3>
                 </motion.div>
                  <motion.div whileHover={{scale:1.2}} className='card'>
-                  <img src="public/jewel3.png " alt="Necklace" className='card-image' />
+                  <img src="/jewel3.png" alt="Necklace" className='card-image' />
                   <h3 className='card-title'>Necklaces</h3>
                 </motion.div>
                   <motion.div whileHover={{scale:1.2}} className='card'>
-                  <img src="public/jewel4.jpg " alt="Necklace" className='card-image' />
+                  <img src="/jewel4.jpg" alt="Necklace" className='card-image' />
                   <h3 className='card-title'>Necklaces</h3>
                 </motion.div>
               </div>
@@ -55,31 +55,31 @@ function App() {
             <div className='trending-cards'>
                 <div className='trends-cards'>
                     <div className='card-trend-left'>
-                      <img src="public/jewel6.webp" alt="Ring" className='trend-image' />
+                      <img src="/jewel6.webp" alt="Ring" className='trend-image' />
                     </div>
                      <div className="card-trend-right">
                         <div className="card-trend2">
-                          <img src="public/jewel7.jpg" alt="Trend 1" className="trend-image" />
+                          <img src="/jewel7.jpg" alt="Trend 1" className="trend-image" />
                         </div>
 
                         <div className="card-trend3">
-                          <img src="public/jewel5.webp" alt="Trend 2" className="trend-image" />
+                          <img src="/jewel5.webp" alt="Trend 2" className="trend-image" />
                         </div>
                       </div>
                 </div>
             </div>
             <div className='footer'>
-                <div class="footer-container">
+                <div className="footer-container">
 
-                  <div class="footer-section">
-                    <h3 class="footer-logo">Jewellery</h3>
-                    <p class="footer-text">
+                  <div className="footer-section">
+                    <h3 className="footer-logo">Jewellery</h3>
+                    <p className="footer-text">
                       Timeless jewellery crafted with elegance, purity, and passion.
                       Designed to celebrate every precious moment of your life.
                     </p>
                   </div>
 
-                  <div class="footer-section">
+                  <div className="footer-section">
                     <h4>Quick Links</h4>
                     <ul>
                       <li><a href="#">Shop Online</a></li>
@@ -89,7 +89,7 @@ function App() {
                     </ul>
                   </div>
 
-                  <div class="footer-section">
+                  <div className="footer-section">
                     <h4>Customer Care</h4>
                     <ul>
                       <li><a href="#">Contact Us</a></li>
@@ -99,7 +99,7 @@ function App() {
                     </ul>
                   </div>
 
-                  <div class="footer-section">
+                  <div className="footer-section">
                     <h4>Contact</h4>
                     <p>Email: support@jewellery.com</p>
                     <p>Phone: +91 98765 43210</p>
@@ -108,7 +108,7 @@ function App() {
 
                 </div>
 
-                <div class="footer-bottom">
+                <div className="footer-bottom">
                   © 2026 Jewellery. All Rights Reserved.
                 </div>
             </div>
