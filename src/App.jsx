@@ -31,7 +31,7 @@ function App() {
               <h2 className='collec-title'>Collections</h2>
               <div className='cards'>
                 <motion.div whileHover={{scale:1.2}} className='card'>
-                  <img src="/jewell1.jpg" alt="Necklace" className='card-image' />
+                  <img src="/jewel1.jpg" alt="Necklace" className='card-image' />
                   <h3 className='card-title'>Necklaces</h3>
                   </motion.div>
                 <motion.div whileHover={{scale:1.2}} className='card'>
